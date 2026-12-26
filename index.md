@@ -7,12 +7,12 @@ layout: home
 
 <!-- --- -->
 
-Wormshop 2027 is devoted to the approach to interaction between classical proof theory, especially ordinal analysis, and provability logic, modal logic and reflection principles.
+Wormshop 2027 is devoted to the interaction between classical proof theory, especially ordinal analysis, and provability logic, modal logic and reflection principles.
 
 The aim of this workshop is to bring together experts in relevant fields to discuss recent advances and foster new collaborations. No proceedings will be published.
 
 
- Topics include, but are not restricted to:
+Topics include, but are not restricted to:
 
 - Provability logics and algebras
 - Reflection principles
@@ -25,7 +25,7 @@ The aim of this workshop is to bring together experts in relevant fields to disc
 
 ---
 
-### Programme
+#### Programme
 
 There will be *6 keynote talks* (45 minutes each), *15 further talks* (45 minutes each), and *8 short PhD talks* (20 minutes each). 
 
@@ -150,6 +150,8 @@ for presentations will open soon.* See the [registration page]({{ site.baseurl }
 
 </div>
 
+</div>
+
 ----
 
 #### Poster
@@ -160,7 +162,7 @@ for presentations will open soon.* See the [registration page]({{ site.baseurl }
 
 ---
 
-### Sponsors
+#### Sponsors
 
 The Wormshop 2027 is sponsored by [UGent Doctoral Schools](https://www.ugent.be/doctoralschool/) with the support of the Flemish Government.
 

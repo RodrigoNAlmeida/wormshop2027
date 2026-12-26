@@ -3,9 +3,7 @@ layout: location
 title: Location
 ---
 
-The conference will take place at **Het Rustpunt** (Dutch for "The Rest Point")
-in the **Prinsenzaal** (Dutch for "Prince's Hall"). It is part of the Carmelite
-Monastery, a restored 17<sup>th</sup> century monastery in the heart of Ghent.
+The conference will take place at **Het Rustpunt** (Dutch for "The Rest Point") in the **Prinsenzaal** (Dutch for "Prince's Hall"). It is part of the Carmelite Monastery, a restored 17<sup>th</sup> century monastery in the heart of Ghent.
 
 **Address:**
 > Prinsenzaal ([Link](https://www.hetrustpunt.com/nl/zaalverhuur/115/prince-s-hall))\
@@ -14,9 +12,7 @@ Monastery, a restored 17<sup>th</sup> century monastery in the heart of Ghent.
 > 9000 Gent\
 > Belgium
 
-The access code for the entrance is *1940#* (with the '#'); it can be entered
-on the black keypad to the left of the door. You will need to follow the signs
-after entering.
+The access code for the entrance is *1940#* (with the '#'); it can be entered on the black keypad to the left of the door. You will need to follow the signs after entering.
 
 There is an alternate entrance closer to the Prinsenzaal from the outside.
 

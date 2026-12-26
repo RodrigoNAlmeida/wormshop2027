@@ -2,8 +2,8 @@
 layout: home
 ---
 
-<!-- The 7<sup>th</sup> edition of the Wormshop will take place at Ghent University -->
-<!-- from **September 2 - 5, 2024**. -->
+<!-- The 8<sup>th</sup> edition of the Wormshop will take place at Ghent University -->
+<!-- from **May 3 - 6, 2027**. -->
 
 <!-- --- -->
 
@@ -27,9 +27,26 @@ The aim of this workshop is to bring together experts in relevant fields to disc
 
 ### Programme
 
-There will be *6 keynote talks* (45 minutes each), *15 further talks* (45 minutes each), and *8 short PhD talks* (20 minutes each). Talks run from 9:30 to 17:40 each day, with a lunch break from 13:00 to 15:00.
+There will be *6 keynote talks* (45 minutes each), *15 further talks* (45 minutes each), and *8 short PhD talks* (20 minutes each). 
 
-Registration opens at 8:45 on Monday.
+<style>
+.schedule { width: 100%; min-width: 600px; margin: 1rem 0; background: #fff; border-collapse: collapse; }
+.schedule th { background: #2a1e63; color: #fff; }
+.schedule th, .schedule td { padding: 0.7rem; border: 1px solid #dee2e6; border-width: 1px 0; }
+.schedule td:first-child { color: #5a6270; white-space: nowrap; }
+.schedule .social { background: #fff6d6; }
+</style>
+
+<div class="table-responsive">
+<table class="schedule">
+<tr><th>Time</th><th>Mon 3 May</th><th>Tue 4 May</th><th>Wed 5 May</th><th>Thu 6 May</th></tr>
+<tr><td>8:45</td><td>Registration opens</td><td></td><td></td><td></td></tr>
+<tr><td>9:30 – 13:00</td><td>Talks</td><td>Talks</td><td>Talks</td><td>Talks</td></tr>
+<tr><td>13:00 – 15:00</td><td>Lunch</td><td>Lunch</td><td>Lunch</td><td>Lunch</td></tr>
+<tr><td>15:00 – 17:40</td><td>Talks</td><td>Talks</td><td class="social">Excursion</td><td>Talks</td></tr>
+<tr><td>18:45</td><td></td><td></td><td class="social">Social dinner</td><td></td></tr>
+</table>
+</div>
 
 
 ---
@@ -41,8 +58,10 @@ Registration opens at 8:45 on Monday.
 *Submission instructions will be posted here soon* 
 
 
-**Registration:** Registration and the call
-for presentations will open soon; see the [registration page]({{ site.baseurl }}/registration) for the fees.
+**Registration:** 
+
+*Registration and the call
+for presentations will open soon.* See the [registration page]({{ site.baseurl }}/registration) for the fees.
 
 ---
 
@@ -56,9 +75,6 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
   <div><a href="https://www.gu.se/en/about/find-staff/baharehafshari"><strong>Bahareh Afshari</strong></a></div>
   <div class="small">University of Gothenburg</div>
 </div>
-
-
-<div class="row text-center mt-4">
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
   <img src="{{ site.baseurl }}/_assets/speakers/sergei_artemov.jpg" alt="Portrait of Sergei Artemov"
@@ -75,7 +91,7 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
 </div>
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
-  <img src="{{ site.baseurl }}/_assets/speakers/stepan_kuznetsov.jpg" alt="Portrait of Stepan Kuznetsov"
+  <img src="{{ site.baseurl }}/_assets/speakers/stepan_kuznetsov.jpg" alt="Stepan Kuznetsov"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
   <div><a href="https://homepage.mi-ras.ru/~sk/"><strong>Stepan Kuznetsov</strong></a></div>
   <div class="small">Steklov Institute</div>
@@ -84,7 +100,7 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
 <div class="col-6 col-md-4 col-lg-3 mb-4">
   <img src="{{ site.baseurl }}/_assets/speakers/albert_visser.jpg" alt="Portrait of Albert Visser"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
-  <div><a href="https://www.phil.uu.nl/profiel/albert.visser/"><strong>Portrait of Albert Visser</strong></a></div>
+  <div><a href="https://www.phil.uu.nl/profiel/albert.visser/"><strong>Albert Visser</strong></a></div>
   <div class="small">Utrecht University</div>
 </div>
 
@@ -133,9 +149,18 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
 </div>
 
 </div>
-</div>
 
-#### Sponsors
+---
+
+#### Poster
+
+[![Wormshop 2027 poster]({{ site.baseurl }}/_assets/poster/wormshop2027-poster.png){: width="220" }]({{ site.baseurl }}/_assets/poster/wormshop2027-poster.pdf)
+
+[Download the poster (PDF)]({{ site.baseurl }}/_assets/poster/wormshop2027-poster.pdf)
+
+---
+
+### Sponsors
 
 The Wormshop 2027 is sponsored by [UGent Doctoral Schools](https://www.ugent.be/doctoralschool/) with the support of the Flemish Government.
 

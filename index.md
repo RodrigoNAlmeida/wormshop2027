@@ -105,9 +105,9 @@ for presentations will open soon.* See the [registration page]({{ site.baseurl }
 </div>
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
-  <img src="{{ site.baseurl }}/_assets/speakers/james_walsh.jpg" alt="Portrait of Albert Visser"
+  <img src="{{ site.baseurl }}/_assets/speakers/james_walsh.jpg" alt="Portrait of James Walsh"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
-  <div><a href="https://www.jameswalsh.org/"><strong>Portrait of James Walsh</strong></a></div>
+  <div><a href="https://www.jameswalsh.org/"><strong>James Walsh</strong></a></div>
   <div class="small">New York University</div>
 </div>
 
@@ -150,7 +150,7 @@ for presentations will open soon.* See the [registration page]({{ site.baseurl }
 
 </div>
 
----
+----
 
 #### Poster
 

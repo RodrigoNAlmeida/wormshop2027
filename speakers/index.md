@@ -1,5 +1,5 @@
 ---
-layout: speaker-overview
+layout: page
 title: Speakers
 ---
 

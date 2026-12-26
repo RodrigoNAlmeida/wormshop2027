@@ -1,5 +1,5 @@
 ---
-layout: talk-overview
+layout: page
 title: Talks
 mathjax: true
 ---

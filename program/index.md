@@ -1,5 +1,6 @@
 ---
-layout: program
+layout: page
+title: Program
 mathjax: true
 regenerate: true
 ---

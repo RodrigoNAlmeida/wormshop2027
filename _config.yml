@@ -61,7 +61,7 @@ conference:
         relative_url: /registration
       - name: 'Previous Editions'
         menu:
-	  - name: 2024
+          - name: 2024
             absolute_url: 'https://wormshop2024.ugent.be/'
           - name: 2023
             absolute_url: 'https://wormshop2023.inf.unibe.ch/'

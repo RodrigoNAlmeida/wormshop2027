@@ -57,7 +57,6 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
   <div class="small">University of Gothenburg</div>
 </div>
 
-</div>
 
 <div class="row text-center mt-4">
 
@@ -68,33 +67,25 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
   <div class="small">CUNY Graduate Center</div>
 </div>
 
-</div>
-
 <div class="col-6 col-md-4 col-lg-3 mb-4">
   <img src="{{ site.baseurl }}/_assets/speakers/rosalie_iemhoff.jpg" alt="Portrait of Rosalie Iemhoff"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
   <div><a href="https://www.uu.nl/staff/RIemhoff"><strong>Rosalie Iemhoff</strong></a></div>
-  <div class="small">University of Utrecht</div>
-</div>
-
+  <div class="small">Utrecht University</div>
 </div>
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
   <img src="{{ site.baseurl }}/_assets/speakers/stepan_kuznetsov.jpg" alt="Portrait of Stepan Kuznetsov"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
-  <div><a href="https://homepage.mi-ras.ru/~sk/"><strong>Stepan Kuznetsov Iemhoff</strong></a></div>
+  <div><a href="https://homepage.mi-ras.ru/~sk/"><strong>Stepan Kuznetsov</strong></a></div>
   <div class="small">Steklov Institute</div>
-</div>
-
 </div>
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
   <img src="{{ site.baseurl }}/_assets/speakers/albert_visser.jpg" alt="Portrait of Albert Visser"
        class="rounded-circle mb-2" style="width:150px;height:150px;object-fit:cover">
   <div><a href="https://www.phil.uu.nl/profiel/albert.visser/"><strong>Portrait of Albert Visser</strong></a></div>
-  <div class="small">University of Utrecht</div>
-</div>
-
+  <div class="small">Utrecht University</div>
 </div>
 
 <div class="col-6 col-md-4 col-lg-3 mb-4">
@@ -105,8 +96,6 @@ for presentations will open soon; see the [registration page]({{ site.baseurl }}
 </div>
 
 </div>
-
-
 
 ---
 
